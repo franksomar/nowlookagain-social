@@ -1,0 +1,22 @@
+{
+  "zona_horaria": "Europe/Madrid",
+  "publicaciones": [
+    {
+      "id": "02",
+      "fecha": "2026-12-11",
+      "hora": "15:30",
+      "redes": "LinkedIn+Instagram",
+      "pieza": "Is 42 a lot?",
+      "texto_linkedin": "42.\n\nIs that a lot?\n\nBe honest: your brain already tried to answer. Good or bad, high or low, worry or relax.\n\nBut with nothing next to it, a number can't tell you anything. It just sits there, waiting for something to compare it with.\n\nWe see numbers like this every day: in dashboards, quarterly reports, headlines. \"Satisfaction: 42%.\" \"Growth: 3.1%.\" \"42 incidents this month.\" And we nod as if we knew what they meant.\n\nSwipe through the carousel and watch the same 42 change its meaning.\n\nThis is one of the 13 small questions in my book Now Look Again: Visual Thinking for a World of Numbers, Charts and Headlines. It's probably the one I use most, in meetings and in front of the news.\n\nWhat's the last number you saw that needed one more number next to it?\n\nhttps://nowlookagain.com",
+      "texto_instagram": "42.\nIs that a lot? 🤔\n\nSwipe → and watch the same number change its meaning.\n\nOne of the 13 questions from my book Now Look Again. Link in bio.\n\n#dataviz #datavisualization #visualthinking #datastorytelling #statistics #dataliteracy #infographic #charts #nowlookagain",
+      "enlace": "https://nowlookagain.com",
+      "imagenes": [
+        "https://franksomar.github.io/nowlookagain-social/img/02/02_1.png",
+        "https://franksomar.github.io/nowlookagain-social/img/02/02_2.png",
+        "https://franksomar.github.io/nowlookagain-social/img/02/02_3.png",
+        "https://franksomar.github.io/nowlookagain-social/img/02/02_4.png"
+      ],
+      "estado": "revisado"
+    }
+  ]
+}
