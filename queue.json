@@ -19,6 +19,24 @@
         "https://franksomar.github.io/nowlookagain-social/img/02/02_4.jpg"
       ],
       "pdf_linkedin": "https://franksomar.github.io/nowlookagain-social/img/02/02.pdf",
+      "instagram_files": [
+        {
+          "image_url": "https://franksomar.github.io/nowlookagain-social/img/02/02_1.jpg",
+          "media_type": "IMAGE"
+        },
+        {
+          "image_url": "https://franksomar.github.io/nowlookagain-social/img/02/02_2.jpg",
+          "media_type": "IMAGE"
+        },
+        {
+          "image_url": "https://franksomar.github.io/nowlookagain-social/img/02/02_3.jpg",
+          "media_type": "IMAGE"
+        },
+        {
+          "image_url": "https://franksomar.github.io/nowlookagain-social/img/02/02_4.jpg",
+          "media_type": "IMAGE"
+        }
+      ],
       "estado": "revisado"
     }
   ]
