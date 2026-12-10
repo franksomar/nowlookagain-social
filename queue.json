@@ -38,6 +38,29 @@
         }
       ],
       "estado": "revisado"
+    },
+    {
+      "id": "03",
+      "fecha": "2026-12-15",
+      "hora": "15:30",
+      "redes": "LinkedIn+Instagram",
+      "pieza": "Anuncio oficial: por qué escribí este libro",
+      "texto_linkedin": "It's official: my book is out.\n\nNow Look Again: Visual Thinking for a World of Numbers, Charts and Headlines.\n\nIt started on an ordinary evening, watching the news with my mother. A political party was showing a chart, and the chart wasn't honest. I asked her what she thought. She hadn't noticed anything.\n\nThat stayed with me. Not because she missed it, but because almost anyone would. We see numbers, charts and headlines every day, and nobody teaches us how to see them. At school we learned reading, writing and maths. Not seeing.\n\nI've spent more than twenty years teaching computer graphics and data visualization at Universitat Jaume I and other universities across Europe. This book is my attempt to take what happens in those classrooms and put it in your hands.\n\nIt isn't a technical manual. It's a series of small visual experiments: you'll count dots that don't exist, follow lines to an airport and decide whether 42 is a lot. You do the experiment first. The answer is on the next page.\n\nBy the last page, I hope you'll do what my mother couldn't do that night: look again.\n\nOne more thing. The book is signed Frank Somar. It's not a secret: read it backwards.\n\nIf you read it, I'd love to know which page made you look twice.\n\nhttps://nowlookagain.com/amazon",
+      "texto_instagram": "It's out. 📕\nNow Look Again: Visual Thinking for a World of Numbers, Charts and Headlines.\n\nIt started one evening, watching the news with my mother. A chart on TV wasn't honest, and she didn't notice. Almost nobody would.\n\n20+ years teaching data visualization, turned into small visual experiments that train your eyes.\n\nFrank Somar? Read it backwards. 😉\n\nLink in bio.\n\n#newbook #booklaunch #dataviz #datavisualization #visualthinking #dataliteracy #authorsofinstagram #nowlookagain",
+      "linkedin_commentary_api": "It's official: my book is out.\\n\\nNow Look Again: Visual Thinking for a World of Numbers, Charts and Headlines.\\n\\nIt started on an ordinary evening, watching the news with my mother. A political party was showing a chart, and the chart wasn't honest. I asked her what she thought. She hadn't noticed anything.\\n\\nThat stayed with me. Not because she missed it, but because almost anyone would. We see numbers, charts and headlines every day, and nobody teaches us how to see them. At school we learned reading, writing and maths. Not seeing.\\n\\nI've spent more than twenty years teaching computer graphics and data visualization at Universitat Jaume I and other universities across Europe. This book is my attempt to take what happens in those classrooms and put it in your hands.\\n\\nIt isn't a technical manual. It's a series of small visual experiments: you'll count dots that don't exist, follow lines to an airport and decide whether 42 is a lot. You do the experiment first. The answer is on the next page.\\n\\nBy the last page, I hope you'll do what my mother couldn't do that night: look again.\\n\\nOne more thing. The book is signed Frank Somar. It's not a secret: read it backwards.\\n\\nIf you read it, I'd love to know which page made you look twice.\\n\\nhttps://nowlookagain.com/amazon",
+      "linkedin_title_api": "Anuncio oficial: por qué escribí este libro",
+      "enlace": "https://nowlookagain.com/amazon",
+      "imagenes": [
+        "https://franksomar.github.io/nowlookagain-social/img/03/03_1.jpg"
+      ],
+      "pdf_linkedin": "https://franksomar.github.io/nowlookagain-social/img/03/03.pdf",
+      "instagram_files": [
+        {
+          "image_url": "https://franksomar.github.io/nowlookagain-social/img/03/03_1.jpg",
+          "media_type": "IMAGE"
+        }
+      ],
+      "estado": "revisado"
     }
   ]
 }
